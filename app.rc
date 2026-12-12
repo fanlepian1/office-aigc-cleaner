@@ -1,0 +1,26 @@
+#pragma code_page(65001)
+101 ICON "app.ico"
+201 RCDATA "miniz/LICENSE"
+202 RCDATA "pugixml/LICENSE.md"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "FileDescription", "AIGC 标识清理\0"
+   VALUE "ProductName", "文档标识清理\0"
+   VALUE "ProductVersion", "1.0.0\0"
+   VALUE "FileVersion", "1.0.0\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x804, 1200
+ END
+END

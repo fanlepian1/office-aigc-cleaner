@@ -1,0 +1,14 @@
+/build*/
+/out/
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+*.o
+*.obj
+*.exe
+*.pdb
+*.zip
+*.tmp
+Thumbs.db
+Desktop.ini
